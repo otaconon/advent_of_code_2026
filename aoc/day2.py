@@ -1,6 +1,4 @@
 from pathlib import Path
-from collections import Counter
-
 from aoc.solution import Solution
 
 class Day2(Solution):
@@ -11,9 +9,4 @@ class Day2(Solution):
   def part1(self): return self.dist(self.input)
   def part2(self): return self.dist("".join(c * self.input.count(c) for c in "rvbgyo"))
 
-def main():
-  sol = Day2(Path("inputs/day2.txt"))
-  print(sol)
-
-if __name__ == "__main__":
-  main()
+print(Day2(Path("inputs/day2.txt")))
