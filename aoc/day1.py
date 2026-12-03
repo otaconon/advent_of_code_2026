@@ -15,4 +15,5 @@ class Day1(Solution):
     ids_cnt = Counter(int(id.strip()) for id in ids)
     return reduce(operator.mul, sorted([id for id in ids_cnt], key=lambda x: ids_cnt[x])[:3])
 
-print(Day1(Path("inputs/day1.txt")))
+if __name__ == "__main__":
+  print(Day1(Path("inputs/day1.txt")))

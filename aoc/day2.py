@@ -9,4 +9,5 @@ class Day2(Solution):
   def part1(self): return self.dist(self.input)
   def part2(self): return self.dist("".join(c * self.input.count(c) for c in "rvbgyo"))
 
-print(Day2(Path("inputs/day2.txt")))
+if __name__ == "__main__":
+  print(Day2(Path("inputs/day2.txt")))
