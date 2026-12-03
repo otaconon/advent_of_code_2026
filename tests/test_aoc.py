@@ -14,7 +14,7 @@ EXPECTED = {
 def get_solution(day: int, example: int):
   module = importlib.import_module(f"aoc.day{day}")
   cls = getattr(module, f"Day{day}")
-  return cls(INPUTS / f"day{day}_example{example}.txt")
+  return cls(INPUTS / f"day{day}" / f"day{day}_example{example}.txt")
 
 CASES = [
   pytest.param(day, example, part, expected, id=f"day{day}-example{example}-part{part}")
