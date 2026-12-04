@@ -1,19 +1,12 @@
-from functools import reduce
 from collections import Counter
-import operator
 from pathlib import Path
 from aoc.solution import Solution
+from math import prod
 
 class Day1(Solution):
-  def part1(self):
-    ids = self.input.split('\n')
-    ids_cnt = Counter(int(id.strip()) for id in ids)
-    return reduce(operator.mul, sorted([id for id in ids_cnt], reverse=True, key=lambda x: ids_cnt[x])[:3])
+  def part1(self): return prod(k for k, _ in Counter(map(int, self.input.split())).most_common(3))
+  def part2(self) -> int: return prod(k for k, _ in Counter(map(int, self.input.split())).most_common()[-3:])
 
-  def part2(self) -> int:
-    ids = self.input.split('\n')
-    ids_cnt = Counter(int(id.strip()) for id in ids)
-    return reduce(operator.mul, sorted([id for id in ids_cnt], key=lambda x: ids_cnt[x])[:3])
 
 if __name__ == "__main__":
   print(Day1(Path("inputs/day1/day1.txt")))
