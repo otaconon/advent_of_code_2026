@@ -1,8 +1,5 @@
 from pathlib import Path
 from aoc.solution import Solution
-from itertools import combinations as combs
-from itertools import permutations as perms
-import math
 
 class Day4(Solution):
   def __init__(self, path: Path):

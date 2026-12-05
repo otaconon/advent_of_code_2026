@@ -9,7 +9,8 @@ EXPECTED = {
   1: ((186276, 193050),),
   2: ((16, None), (11, None), (30, None), (35, None), (None, 32), (None, 33), (None, 55), (None, 103)),
   3: ((5, None), (2, None), (30, None), (None, 1), (None, 6), (None, 5)),
-  4: ((3, None), (2, None), (5, None), (4, None), (1, None), (1, None), (None, 16))
+  4: ((3, None), (2, None), (5, None), (4, None), (1, None), (1, None), (None, 16)),
+  5: ((4268, 35332647),)
 }
 
 def get_solution(day: int, example: int):
